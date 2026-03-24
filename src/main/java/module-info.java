@@ -13,6 +13,6 @@ module com.example.demo3 {
     requires java.sql;
     requires jbcrypt;
 
-    opens com.example.demo3 to javafx.fxml;
-    exports com.example.demo3;
+    opens SparkAI to javafx.fxml;
+    exports SparkAI;
 }
