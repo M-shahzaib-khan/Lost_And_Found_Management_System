@@ -20,7 +20,7 @@ public class LoginScreen {
     public LoginScreen(Stage stage) { this.stage = stage; }
 
     public void show() {
-        stage.setTitle("TraceIT — Login");
+        stage.setTitle("SparkAI — Login");
 
         // Left branding panel
         VBox leftPanel = new VBox(20);
@@ -31,7 +31,7 @@ public class LoginScreen {
         leftPanel.setStyle("-fx-background-color: #1A3C5E;");
         leftPanel.setPadding(new Insets(50, 25, 50, 25));
 
-        Text logoText = new Text("🔍 TraceIT");
+        Text logoText = new Text("🔍 SparkAI");
         logoText.setStyle("-fx-fill: white; -fx-font-size: 28px; -fx-font-weight: bold;");
         Text tagline = new Text("Lost & Found\nManagement System");
         tagline.setStyle("-fx-fill: #A8C8E8; -fx-font-size: 13px; -fx-text-alignment: center;");
@@ -48,7 +48,7 @@ public class LoginScreen {
 
         Text heading = new Text("Welcome Back");
         heading.getStyleClass().add("section-heading");
-        Text sub = new Text("Sign in to your TraceIT account");
+        Text sub = new Text("Sign in to your SparkAI account");
         sub.setStyle("-fx-fill: #7A8FA6; -fx-font-size: 13px;");
 
         Label emailLbl = new Label("Email Address");

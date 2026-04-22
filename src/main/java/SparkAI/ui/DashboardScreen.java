@@ -15,7 +15,7 @@ public class DashboardScreen {
     public DashboardScreen(Stage stage) { this.stage = stage; }
 
     public void show() {
-        stage.setTitle("TraceIT — Dashboard");
+        stage.setTitle("SparkAI — Dashboard");
         User user = SessionManager.getInstance().getCurrentUser();
         String name = user != null ? user.getFullName() : "User";
         boolean isAdmin = SessionManager.getInstance().isAdmin();
@@ -78,7 +78,7 @@ public class DashboardScreen {
         sidebar.getStyleClass().add("sidebar");
         sidebar.setPrefWidth(210); sidebar.setMinWidth(180); sidebar.setMaxWidth(220);
 
-        Label title = new Label("🔍 TraceIT");
+        Label title = new Label("🔍 SparkAI");
         title.getStyleClass().add("sidebar-title");
         title.setPadding(new Insets(20,16,16,16));
 

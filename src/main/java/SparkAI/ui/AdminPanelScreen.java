@@ -27,7 +27,7 @@ public class AdminPanelScreen {
     public AdminPanelScreen(Stage stage) { this.stage = stage; }
 
     public void show() {
-        stage.setTitle("TraceIT — Admin Panel");
+        stage.setTitle("SparkAI — Admin Panel");
 
         // ── Sidebar ───────────────────────────────────────────────────────
         VBox sidebar = new VBox(0);
@@ -36,7 +36,7 @@ public class AdminPanelScreen {
         sidebar.setMinWidth(180);
         sidebar.setMaxWidth(220);
 
-        Label sideTitle = new Label("🔍 TraceIT");
+        Label sideTitle = new Label("🔍 SparkAI");
         sideTitle.getStyleClass().add("sidebar-title");
         sideTitle.setPadding(new Insets(20, 16, 16, 16));
 

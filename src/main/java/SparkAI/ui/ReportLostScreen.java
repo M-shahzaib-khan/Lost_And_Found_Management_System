@@ -18,7 +18,7 @@ public class ReportLostScreen {
     public ReportLostScreen(Stage stage) { this.stage = stage; }
 
     public void show() {
-        stage.setTitle("TraceIT — Report Lost Item");
+        stage.setTitle("SparkAI — Report Lost Item");
 
         VBox sidebar = DashboardScreen.buildSidebar(stage, "lost");
 

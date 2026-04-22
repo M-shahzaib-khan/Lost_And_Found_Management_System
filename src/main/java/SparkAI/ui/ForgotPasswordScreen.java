@@ -19,7 +19,7 @@ public class ForgotPasswordScreen {
     public ForgotPasswordScreen(Stage stage) { this.stage = stage; }
 
     public void show() {
-        stage.setTitle("TraceIT — Reset Password");
+        stage.setTitle("SparkAI — Reset Password");
 
         VBox card = new VBox(13);
         card.getStyleClass().add("card");

@@ -21,7 +21,7 @@ public class MatchesScreen {
     public MatchesScreen(Stage stage) { this.stage = stage; }
 
     public void show() {
-        stage.setTitle("TraceIT — Item Matches");
+        stage.setTitle("SparkAI — Item Matches");
         VBox sidebar = DashboardScreen.buildSidebar(stage, "matches");
 
         VBox content = new VBox(16);

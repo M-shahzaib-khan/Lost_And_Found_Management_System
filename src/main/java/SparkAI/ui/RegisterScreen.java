@@ -21,7 +21,7 @@ public class RegisterScreen {
     public RegisterScreen(Stage stage) { this.stage = stage; }
 
     public void show() {
-        stage.setTitle("TraceIT — Create Account");
+        stage.setTitle("SparkAI — Create Account");
 
         // Left panel
         VBox leftPanel = new VBox(20);
@@ -32,7 +32,7 @@ public class RegisterScreen {
         leftPanel.setStyle("-fx-background-color: #1A3C5E;");
         leftPanel.setPadding(new Insets(50, 22, 50, 22));
 
-        Text logo = new Text("🔍 TraceIT");
+        Text logo = new Text("🔍 SparkAI");
         logo.setStyle("-fx-fill: white; -fx-font-size: 26px; -fx-font-weight: bold;");
         Text tag = new Text("Create your account\nto report or find lost items.");
         tag.setStyle("-fx-fill: #A8C8E8; -fx-font-size: 12px; -fx-text-alignment: center;");
